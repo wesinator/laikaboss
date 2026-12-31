@@ -230,13 +230,13 @@ rule type_is_sh
 
 /*------------------ Archiving Only ------------------*/
 
-rule type_is_xps
+/*rule type_is_xps
 {
     meta:
 	file_type = "xps"
     condition:
         uint32be(0) == 0x504B0304
-}
+}*/
 
 rule type_is_msi
 {
