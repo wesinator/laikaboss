@@ -235,7 +235,7 @@ rule type_is_xps
     meta:
 	file_type = "xps"
     condition:
-        uint32(0) == 0x504B0304
+        uint32be(0) == 0x504B0304
 }
 
 rule type_is_msi
